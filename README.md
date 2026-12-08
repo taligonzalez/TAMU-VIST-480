@@ -5,8 +5,8 @@
 Level Challenge Assignment Documentation and Playthroughs
 
 ## Tech Stack
-Super Mario Maker 2
-Procreate
+- Super Mario Maker 2
+- Procreate
 
 ## Repository Contents
 ### Level Challenge 1
